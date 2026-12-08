@@ -1,34 +1,20 @@
 
-<table>
-<tr>
-<td width="70%" valign="middle">
+<h1 align="center">Hi 👋, I'm Kamalambika S</h1>
 
-<h1>Hi 👋, I'm Kamalambika S</h1>
+<h3 align="center">AI & Data Science Student | Aspiring Software Developer</h3>
 
-<h3>AI & Data Science Student | Aspiring Software Developer</h3>
-
-<p>
-Building intelligent solutions through AI, Machine Learning and Software Development.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Building+Innovative+Projects;Turning+Ideas+into+Solutions" alt="Typing SVG"/>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&width=450&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Building+Innovative+Projects;Turning+Ideas+into+Solutions" alt="Typing SVG"/>
-
-<p>
-<a href="https://www.linkedin.com/in/kamalambika-sivanantham-600447331/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:kamalambikasivanantham@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kamalambika-sivanantham-600447331/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:kamalambikasivanantham@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
-
-</td>
-
-<td width="30%" align="center" valign="middle">
-<img src="https://github.com/Kamalambika-Sivanantham.png" width="180" alt="Kamalambika Profile Photo"/>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -45,7 +31,7 @@ Building intelligent solutions through AI, Machine Learning and Software Develop
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -53,7 +39,7 @@ Building intelligent solutions through AI, Machine Learning and Software Develop
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### AI & Data Science
+**AI & Data Science**
 
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
@@ -63,7 +49,7 @@ Building intelligent solutions through AI, Machine Learning and Software Develop
 <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
 </p>
 
-### Tools & Technologies
+**Tools & Technologies**
 
 <p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -83,11 +69,11 @@ Building intelligent solutions through AI, Machine Learning and Software Develop
 
 ### 💧 GreySense AI
 - IoT-based greywater management concept.
-- Water-quality monitoring using real-time sensor data analysis.
+- Water-quality monitoring using real-time sensor data.
 
 ### 🚗 MobilityOS
 - Smart transportation platform.
-- Route optimization, traffic monitoring and vehicle tracking.
+- Route optimization and traffic monitoring.
 
 ### 🤝 Skill Swap
 - Peer-to-peer skill exchange platform.
@@ -99,28 +85,20 @@ Building intelligent solutions through AI, Machine Learning and Software Develop
 
 ---
 
-## 📌 GitHub Repositories
+## 📌 My GitHub Repositories
 
-Here are some of my repositories:
-
-| Project | Technology |
-|---|---|
-| [SplitAppMain](https://github.com/Kamalambika-Sivanantham/SplitAppMain) | Java |
-| [LeagueApp](https://github.com/Kamalambika-Sivanantham/LeagueApp) | Java |
-| [Diabetes Data Analysis](https://github.com/Kamalambika-Sivanantham/Exploratory-data-analysis-and-data-Visualization-on-diabetes-dataset) | Python |
-| [Missing Values & Outliers](https://github.com/Kamalambika-Sivanantham/Finding-and-Handling-Missing-values-and-Outliers) | Python |
-| [Insurance Claim Classification](https://github.com/Kamalambika-Sivanantham/insurance_claim_classification_using_DecisionTreeClassifier) | Machine Learning |
+- [SplitAppMain](https://github.com/Kamalambika-Sivanantham/SplitAppMain) – Java
+- [LeagueApp](https://github.com/Kamalambika-Sivanantham/LeagueApp) – Java
+- [Diabetes Data Analysis](https://github.com/Kamalambika-Sivanantham/Exploratory-data-analysis-and-data-Visualization-on-diabetes-dataset) – Python
+- [Missing Values & Outliers](https://github.com/Kamalambika-Sivanantham/Finding-and-Handling-Missing-values-and-Outliers) – Python
+- [Insurance Claim Classification](https://github.com/Kamalambika-Sivanantham/insurance_claim_classification_using_DecisionTreeClassifier) – Machine Learning
 
 ---
 
 ## 🏆 Achievements
 
-<p>
-<img src="https://img.shields.io/badge/Google_Agent_Labs-2026-blue?style=for-the-badge"/>
-</p>
-
 - 🥇 **Rank #5 – Individual Category, Google Agent Labs Hackathon 2026.**
-- Participated in multiple AI and Software Development Hackathons.
+- Participated in AI and Software Development Hackathons.
 
 ---
 
@@ -151,30 +129,29 @@ Anna University
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Kamalambika-Sivanantham&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamalambika-Sivanantham&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kamalambika-Sivanantham&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamalambika-Sivanantham&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Kamalambika-Sivanantham&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Kamalambika-Sivanantham&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
-<a href="https://www.linkedin.com/in/kamalambika-sivanantham-600447331/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:kamalambikasivanantham@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/kamalambika-sivanantham-600447331/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:kamalambikasivanantham@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -182,5 +159,5 @@ Anna University
 <h3 align="center">✨ Learning Every Day | Building for Tomorrow ✨</h3>
 
 <p align="center">
-⭐ Thanks for visiting my profile! Let's connect and build something amazing.
+  Thanks for visiting my profile! ⭐
 </p>
