@@ -14,7 +14,7 @@ Passionate about Artificial Intelligence, Machine Learning and building innovati
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&width=450&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Building+Innovative+Projects;Learning+and+Growing+Every+Day" alt="Typing SVG"/>
 
 </td>
-<td width="30%" align="centre" valign="middle">
+<td width="30%" align="left" valign="middle">
 
 <img src="https://github.com/Kamalambika-Sivanantham.png" width="180" alt="Kamalambika Profile Photo"/>
 
