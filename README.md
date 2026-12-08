@@ -1,6 +1,6 @@
 
 <div align="right">
-  <img src="https://github.com/Kamalambika-Sivanantham.png" width="160" alt="Kamalambika Profile Photo"/>
+  <img src="https://github.com/Kamalambika-Sivanantham.png" width="160" style="border-radius: 50%;" alt="Kamalambika Profile Photo"/>
 </div>
 
 # Hi 👋, I'm Kamalambika S
